@@ -1,52 +1,49 @@
 # MITNAI License
 
-**MITNAI-1.0** is a software license created by **AzimuthalLLC**. It explains how people may use, modify, and share software while setting limits on certain uses involving artificial intelligence systems.
+**MITNAI-1.0** is a custom software license from **AzimuthalLLC** for projects that allow conventional use, modification, and distribution while restricting specified uses involving artificial intelligence.
 
-[![License: MITNAI](https://img.shields.io/badge/License-MITNAI_--_1.0-gray.svg?labelColor=red)](./LICENSE)
+[![License: MITNAI](https://img.shields.io/badge/License-MITNAI_1.0-red.svg)](./LICENSE)
 
-## About
+## Why MITNAI?
 
-MITNAI was created to give software developers more control over how their work is used.
+Developers increasingly need to define how their software can interact with AI systems. MITNAI provides a written framework that preserves familiar software-use rights while placing restrictions on:
 
-It allows people to use, modify, and share covered software under the conditions set out in the license. It also places restrictions on certain activities involving artificial intelligence.
+- Using the work to develop, train, test, or operate AI systems.
+- Using AI tools to write, modify, debug, review, or analyze the work.
+- Processing or incorporating the work for prohibited AI purposes.
+- Use by organizations expressly excluded in the license.
 
-## What Does It Allow?
+The license is intended to make those conditions visible and reviewable before a project is used or redistributed.
 
-People who follow the license can:
+## Project status
 
-- Use the software for purposes permitted by the license.
-- Modify the code to suit their needs.
-- Share copies of the software.
-- Distribute modified versions, provided they follow the license terms.
+MITNAI-1.0 is a **custom, source-available license**. It is not the standard MIT License and is not an OSI-approved open-source license.
 
-## What Does It Restrict?
+Read the [complete license text](./LICENSE) before using, modifying, adapting, or distributing the work. The English license text controls.
 
-The license places restrictions on certain activities, including:
+## Apply MITNAI to a project
 
-- Using AI tools to write or modify the code.
-- Using AI to debug, review, or analyze the code.
-- Using the code to train or test AI models.
-- Automatically collecting or processing the code for purposes prohibited by the license.
-- Use by organizations expressly excluded under the license.
+1. Copy the complete [`LICENSE`](./LICENSE) file into the project root.
+2. Preserve the copyright and license notices in copies and substantial portions.
+3. Add a link or badge to the license in the project's README.
+4. Have legal counsel review the license for any organization or jurisdiction-specific requirements.
 
-The exact rules are set out in the `LICENSE` file. Read that file before using, modifying, or distributing the software.
+## Common questions
 
-## Using MITNAI
+### Is MITNAI the MIT License?
 
-To apply MITNAI to a project:
+No. MITNAI starts from a permission and redistribution structure, but it adds artificial-intelligence restrictions and exclusions that are not present in the standard MIT License.
 
-1. Place the complete license text in a file named `LICENSE` in the root of the repository.
-2. Keep the copyright notice with copies and substantial portions of the software, as required by the license.
-3. You may add the license badge shown above to your README.
+### Does this README replace the license?
 
-## Important Information
+No. This summary is for orientation only. If it differs from the license text, [`LICENSE`](./LICENSE) controls.
 
-MITNAI is a custom source-available license. It is not the standard MIT License and is not approved by the Open Source Initiative (OSI).
+### Can the restrictions be interpreted differently?
 
-This README is a plain-language overview, not a replacement for the license. If this summary differs from the `LICENSE` file, the license text controls. The English `LICENSE` file is the controlling version unless a separate written agreement says otherwise.
+Potential ambiguity may exist, and the license should be reviewed carefully by qualified legal counsel before adoption or reliance.
 
 ## License
 
 Copyright (c) 2026 AzimuthalLLC.
 
-See [`LICENSE`](./LICENSE) for the complete terms and conditions.
+MITNAI-1.0. See [`LICENSE`](./LICENSE) for the complete terms and conditions.
