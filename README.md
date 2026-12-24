@@ -1,14 +1,12 @@
-# MITNAI License
+# `MITNAI` MIT + No Artificial Intelligence License
 
-### MIT + No Independent AI Use
-
-**MITNAI-1.0** is a custom, source-available software license developed by **AzimuthalLLC**. It preserves broad permissions for conventional software use, modification, and redistribution while restricting specified independent AI-related uses by designated organizations.
+`MITNAI` Was inspired by `MIT-NC (MIT - No Claude`. It is an License restricting all kinds of Artificial Intelligence from, reading, writing, summarized and derivatives made for training LLM's, and other stuff used by people for unknown purposes.
 
 [![License: MITNAI-1.0](https://img.shields.io/badge/License-MITNAI--1.0-red.svg)](./LICENSE)
 
-## Why MITNAI?
+## Why Choose `MITNAI`?
 
-Publicly available software, documentation, and other online materials can be collected and used in the development of artificial intelligence systems.
+Stuff that is publicly available (E.G. Github Repositories, Documentatione, Websites, and etc) are used to train artificial intelligence by many companies.
 
 AI developers have publicly described using publicly available internet information, datasets, and source code in model development. These practices raise questions about how developers can communicate restrictions on the use of their work.
 
