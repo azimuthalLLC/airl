@@ -10,9 +10,9 @@ Stuff that is publicly available (E.G. Github Repositories, Documentatione, Webs
 
 AI developers have publicly described using publicly available internet information, datasets, and source code in model development. These practices raise questions about how developers can communicate restrictions on the use of their work.
 
-MITNAI provides a licensing framework intended to address these concerns while preserving conventional software-use rights.
+`MITNAI` provides a licensing framework intended to address these concerns while preserving conventional software-use rights.
 
-MITNAI is intended to:
+`MITNAI` is intended to:
 
 - Permit conventional use, modification, and redistribution.
 - Restrict specified AI-related uses, including model training, development, evaluation, and benchmarking.
@@ -65,13 +65,13 @@ MITNAI expressly identifies DeepSeek as an Excluded Party. Refer to the license 
 
 These disclosures demonstrate that publicly available internet content, datasets, and source code can be used in AI development.
 
-They do not establish that any particular MITNAI-licensed repository has been collected or used to train a specific model.
+They do not establish that any particular `MITNAI-licensed` repository has been collected or used to train a specific model.
 
-MITNAI is intended to make the Copyright Holder's licensing conditions explicit rather than assume that public availability automatically grants unrestricted permission for every use.
+`MITNAI` is intended to make the Copyright Holder's licensing conditions explicit rather than assume that public availability automatically grants unrestricted permission for every use.
 
-## MITNAI Badge
+## `MITNAI` Badge
 
-If you're using **MITNAI-1.0** inside your repository or Markdown (`.md`) file, use this Shields.io badge:
+If you're using `MITNAI-1.0` inside your repository or Markdown (`.md`) file, use this Shields.io badge:
 
 ```markdown
 [![License: MITNAI-1.0](https://img.shields.io/badge/License-MITNAI--1.0-red.svg)](./LICENSE)
@@ -81,7 +81,7 @@ The badge displays the MITNAI-1.0 license and links directly to your repository'
 
 ## Project Status
 
-MITNAI-1.0 is a **custom, source-available license**.
+`MITNAI-1.0` is a **custom, source-available license**.
 
 It is not the standard MIT License and is not an OSI-approved open-source license. Its additional restrictions distinguish it from conventional permissive open-source licenses.
 
@@ -89,7 +89,7 @@ The complete [LICENSE](./LICENSE) file contains the authoritative terms and cond
 
 The English license text controls. This README is an informational summary and does not independently grant permissions or impose additional restrictions.
 
-## Applying MITNAI to a Project
+## Applying `MITNAI` to a Project
 
 1. Place the complete [LICENSE](./LICENSE) file in the project's root directory.
 2. Update the copyright notice to identify the applicable copyright holder and year.
