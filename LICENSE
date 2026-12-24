@@ -1,102 +1,190 @@
 MITNAI License (MITNAI-1.0)
 
 SPDX-License-Identifier: LicenseRef-MITNAI
-
 Copyright (c) 2026 AzimuthalLLC
 
-Permission is hereby granted, free of charge, to any person or
-entity obtaining a copy of this software and associated files,
-including source code, research, prose, documentation,
-benchmarks, datasets, model weights, prompts, and
-configurations (the "Work"), excluding AI Systems and persons
-or entities acting on their behalf or for their benefit as
-prohibited under this License, to deal in the Work without
-restriction, including without limitation the rights to use,
-copy, modify, merge, publish, distribute, sublicense, and/or
-sell copies of the Work, subject to the following conditions:
+Subject to the exclusions and conditions below, permission is hereby
+granted, free of charge, to any person or entity other than a Prohibited
+AI Actor to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice,
-including the AI prohibition below, shall be included in all
-copies or substantial portions of the Work. Every
-redistribution, sublicense, or derivative work shall remain
-subject to this License. No redistribution or sublicense
-may grant rights withheld under this License. Modified
-versions shall not be represented as original or official
-releases of AzimuthalLLC.
+1. NOTICE, CMI, AND FLOW-DOWN
 
-Notwithstanding any other provision of this License, no
-permission, authorization, consent, or right is granted to
-any AI System, or to any person or entity acting on behalf
-of, for the benefit of, or in connection with any such
-system, to access, read, inspect, collect, copy, reproduce,
-store, crawl, scrape, index, ingest, process, analyze,
-modify, summarize, transform, distribute, or otherwise
-use the Work, in whole or in part.
+All copies or substantial portions of the Work must retain this
+copyright notice, this entire License, including Sections 1 and 2,
+the SPDX identifier, and all copyright, attribution, and other
+rights-management notices included with the Work.
 
-This prohibition includes, without limitation, code review,
-debugging, bug detection, vulnerability identification,
-security auditing, training, pretraining, fine-tuning,
-inference, retrieval, evaluation, benchmarking, testing,
-research, synthetic data generation, and model development.
+"CMI" means copyright-management information and other identifying
+information associated with the Work, including author, copyright
+holder, license, attribution, and rights-management notices. No
+person or entity may knowingly remove, alter, obscure, or falsify
+CMI in a manner that misrepresents the origin, ownership, or
+licensing of the Work.
 
-No person or entity, including the Copyright Holder,
-contributors, licensees, distributors, recipients, or any
-third party, has authority under this License to grant,
-delegate, sublicense, authorize, approve, or otherwise
-confer permission upon any AI System to access or use the
-Work. No statement, agreement, instruction, consent, or
-purported authorization by any person or entity shall
-create permission under this License for such use. No
-person or entity may circumvent this prohibition by
-providing the Work to another person, service, organization,
-or intermediary for prohibited AI access or use.
+"Covered Artifact" means the Work, any substantial portion of the
+Work, any modification or derivative work incorporating a substantial
+portion of the Work, and any dataset, benchmark, synthetic corpus,
+model weight, prompt, configuration, or other artifact that
+incorporates, reproduces, or is generated through the use of a
+substantial portion of the Work.
 
-These restrictions apply to every AI System regardless
-of its owner, developer, operator, user, hosting provider,
-or purpose, including locally installed, self-hosted,
-private, public, commercial, noncommercial, open-source,
-proprietary, cloud-based, remote, and API-accessed systems.
+Every redistribution, sublicense, or distribution of a Covered
+Artifact must remain subject to this License. Each recipient must
+receive a copy of this License and all notices required by this
+Section. No redistribution, sublicense, modification, or derivative
+work may remove, weaken, circumvent, or supersede the restrictions
+in Section 2.
 
-"AI System" means any artificial intelligence model,
-machine learning model, neural network, generative system,
-automated agent, coding assistant, or other computational
-system that uses learned parameters or comparable
-artificial intelligence techniques to generate, classify,
-predict, retrieve, analyze, transform, or process
-information, regardless of where or by whom it operates.
+Modified versions must be identified as modified and must not be
+misrepresented as original or official releases of AzimuthalLLC.
 
-All rights not expressly granted under this License are
-reserved, including applicable text and data mining rights
-under Article 4(3) of Directive (EU) 2019/790 and equivalent
-laws, to the extent such rights are owned or controlled
-by the Copyright Holder and may lawfully be reserved.
+2. UNIVERSAL AI EXCLUSION AND RESERVATION OF RIGHTS
 
-Any violation of this License automatically terminates
-the violating party's rights under this License, subject
-to applicable law. If the violation is unintentional and
-capable of being cured, those rights may be reinstated
-if the violation is cured within 30 days after written
-notice. Termination shall not affect the rights of
-compliant downstream recipients.
+The permissions granted by this License expressly exclude all
+Prohibited AI Uses described in this Section. No permission, license,
+consent, or authorization for any such use is granted or implied.
 
-No express or implied patent license is granted under
-this License. No permission is granted to use the
-trademarks, service marks, logos, trade names, or branding
-associated with AzimuthalLLC. The names of AzimuthalLLC
-and its contributors shall not be used to endorse or
-promote derivative products without prior written permission.
+All rights not expressly granted are reserved, including applicable
+copyright, database, and text and data mining rights under Article
+4(3) of Directive (EU) 2019/790 and equivalent laws worldwide, to
+the maximum extent permitted by applicable law.
 
-If any provision of this License is held unenforceable,
-that provision shall be enforced to the maximum extent
-permitted by law, and the remaining provisions shall
-remain in full force and effect.
+(a) Definitions.
 
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR
-ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
-ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR
-OTHER DEALINGS IN THE WORK
+"AI System" means any software, model, computational system, or
+service that uses artificial intelligence or machine-learning
+techniques, including learned parameters, neural networks, statistical
+learning, generative models, or comparable techniques, to generate,
+predict, classify, analyze, retrieve, transform, or otherwise process
+information.
+
+AI Systems include, without limitation, large language models,
+foundation models, generative AI, coding assistants, autonomous
+agents, automated research tools, embedding models, retrieval
+systems, and systems incorporating or operating through such
+technologies.
+
+This definition applies regardless of whether an AI System is
+local, self-hosted, private, public, online, cloud-based, open-source,
+proprietary, commercial, noncommercial, independently operated,
+or accessed through an API, application, platform, or third-party
+service.
+
+"Prohibited AI Actor" means any AI System and any natural person,
+legal entity, organization, service provider, or other party that
+engages in, directs, facilitates, or knowingly enables a Prohibited
+AI Use.
+
+"Prohibited AI Use" means any access to, handling of, or use of the
+Work or a Covered Artifact by, for, through, or in connection with
+an AI System, as further described in this Section.
+
+(b) Prohibited AI Uses.
+
+No permission is granted under this License for any AI System or
+Prohibited AI Actor to access, read, inspect, view, retrieve, copy,
+reproduce, download, store, cache, crawl, scrape, index, ingest,
+extract, process, analyze, classify, summarize, transform, modify,
+distribute, or otherwise use the Work or any Covered Artifact, in
+whole or in part.
+
+Prohibited AI Uses include, without limitation:
+
+- code review, code explanation, debugging, bug detection, and
+  code generation based on the Work;
+- security auditing, vulnerability analysis, and automated testing;
+- training, pretraining, post-training, fine-tuning, reinforcement
+  learning, distillation, and model development;
+- inference, retrieval-augmented generation, evaluation,
+  benchmarking, and performance testing;
+- research, data extraction, synthetic-data generation, and
+  dataset creation; and
+- any other activity that uses the Work or a Covered Artifact
+  to develop, operate, improve, evaluate, support, or provide
+  functionality for an AI System.
+
+The prohibition applies whether the use is automated or human-
+initiated, direct or indirect, temporary or permanent, commercial
+or noncommercial, and whether or not the AI System retains the
+Work or its contents after the activity.
+
+(c) No Pass-Through; No Delegation; No Authorization.
+
+No person or entity may submit, upload, transmit, provide, expose,
+or otherwise make the Work or any Covered Artifact available to
+an AI System for a Prohibited AI Use.
+
+No person or entity, including the copyright holder, contributors,
+licensees, distributors, recipients, intermediaries, or third
+parties, has authority under this License to grant, delegate,
+sublicense, approve, waive, or otherwise authorize a Prohibited
+AI Use.
+
+No person or entity may circumvent these restrictions by routing
+the Work through another person, organization, account, platform,
+application, service, or intermediary, or by characterizing a
+Prohibited AI Use as human-directed, user-requested, incidental,
+internal, experimental, educational, or otherwise permissible.
+
+A human request, instruction, supervision, or approval does not
+make a Prohibited AI Use permissible under this License.
+
+(d) Universal Application; No Exceptions.
+
+The restrictions in this Section apply universally to all AI
+Systems and Prohibited AI Actors, without distinction based on
+ownership, operator, location, architecture, access method,
+licensing model, purpose, or manner of operation.
+
+There is no exception under this License for local or self-hosted
+AI, private or internal AI, public or commercial AI services,
+open-source models, coding assistants, APIs, research systems,
+security tools, or AI use requested or supervised by a human.
+
+No consent, request, instruction, approval, or authorization
+from any person or entity creates permission under this License
+for a Prohibited AI Use.
+
+(e) Termination; Cure; Severability.
+
+Any rights granted under this License terminate automatically
+upon a violation of Section 1 or 2.
+
+A licensee that is not itself a Prohibited AI Actor may have its
+rights reinstated if its violation was unintentional and is fully
+cured within thirty (30) days after receipt of written notice
+describing the violation. Reinstatement does not retroactively
+authorize the violation or grant permission for any Prohibited
+AI Use.
+
+No cure, reinstatement, waiver, or continued distribution
+authorizes an AI System or Prohibited AI Actor to engage in a
+Prohibited AI Use.
+
+Termination of one person's rights does not automatically
+terminate the rights of downstream recipients who are
+independently complying with this License.
+
+If any provision of this License is held invalid or unenforceable,
+that provision shall be enforced to the maximum extent permitted
+by applicable law, and the remaining provisions shall remain
+in effect.
+
+No patent license or trademark license is granted under this
+License. The names, trademarks, and service marks of AzimuthalLLC
+and its contributors may not be used to endorse or promote
+products or services derived from the Work without prior
+written permission.
+
+3. DISCLAIMER
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR
+OTHER DEALINGS IN THE WORK.
