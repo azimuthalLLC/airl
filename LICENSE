@@ -87,32 +87,78 @@ to do so, subject to the following conditions:
        through an API, through cloud infrastructure, or through
        another computing environment.
 
-   (c) NO PASS-THROUGH; INDEPENDENT USERS.
+      (c) PERMITTED USE OF ARTIFICIAL INTELLIGENCE SERVICES.
 
-       No licensee may sublicense, transfer, sell, or knowingly
-       provide the Work, or any derivative work, dataset,
-       benchmark, or model weights derived from it, to an
-       Excluded Party for purposes prohibited by this License.
+       Notwithstanding Section 2(b), an otherwise authorized
+       Licensee may submit, provide, or otherwise make the Work
+       available to artificial intelligence systems, models,
+       APIs, and related services (collectively, "AI Services"),
+       including those operated by an Excluded Party, solely
+       to assist the Licensee in exercising the rights granted
+       under this License.
 
-       Merely hosting or publishing the Work on a public
-       repository or website does not, by itself, violate
-       this Section.
+       Such use is permitted only under the following conditions:
 
-       Nothing in this Section restricts independent third-party
-       licensees from using the Work with their own chosen tools
-       or services for their own purposes, including development,
-       debugging, troubleshooting, code review, research, and
-       other ordinary activities.
+       (i)   LICENSEE-DIRECTED PROCESSING. The AI Service must
+             process the Work solely at the direction and for
+             the benefit of the Licensee, and only in connection
+             with the Licensee's own lawful use, development,
+             modification, debugging, testing, documentation,
+             review, or analysis of the Work. The AI Service
+             provider may not determine independent purposes
+             for processing the Work.
 
-       An Excluded Party may process the Work solely as a
-       service provider acting on the documented instructions
-       of an authorized licensee, but only to the extent
-       necessary to provide the requested service and subject
-       to applicable contractual restrictions. Such processing
-       does not grant the service provider any independent
-       right to retain, train on, evaluate, distill from, or
-       otherwise exploit the Work for its own organizational
-       purposes.
+       (ii)  LIMITED SERVICE-PROVIDER RIGHTS. An AI Service
+             provider receives no independent license or right
+             under this License to use, reproduce, modify,
+             distribute, publish, disclose, or otherwise exploit
+             the Work. Any access or processing must be limited
+             to what is reasonably necessary to provide the
+             service requested by the Licensee.
+
+       (iii) NO INDEPENDENT MODEL DEVELOPMENT. Neither an
+             AI Service provider nor its Affiliates may use
+             the Work, or any portion, output, or derivative
+             containing or substantially reproducing it, to
+             train, pretrain, post-train, fine-tune, distill,
+             evaluate, benchmark, improve, or develop any
+             model, dataset, or AI system for the provider's
+             or another party's independent benefit.
+
+       (iv)  LIMITED RETENTION AND DISCLOSURE. An AI Service
+             provider may not retain, disclose, sell, share,
+             or make the Work available for any purpose
+             unrelated to providing the requested service.
+             Temporary processing, caching, or storage is
+             permitted only for as long as reasonably necessary
+             to provide the service, maintain security, prevent
+             abuse, or comply with applicable law. The provider
+             must apply appropriate safeguards and delete the
+             Work when it is no longer reasonably necessary
+             for those purposes, subject to applicable law.
+
+       (v)   LICENSEE SAFEGUARDS. The Licensee must use
+             reasonable efforts to ensure that the AI Service's
+             applicable terms, settings, and contractual
+             protections prohibit uses of the Work that would
+             violate this Section. Where available, the
+             Licensee must disable settings that permit model
+             training, data sharing, or nonessential retention
+             of the Work.
+
+       (vi)  NO TRANSFER OR EXPANSION OF RIGHTS. Submission
+             of the Work to an AI Service does not transfer
+             ownership, grant an independent license, or
+             authorize any use beyond the limited processing
+             permitted by this Section. An AI Service provider
+             does not become an authorized Licensee merely
+             by receiving or processing the Work.
+
+       For clarity, an Excluded Party's operation of an
+       AI Service for an authorized Licensee does not, by
+       itself, violate this License, provided that the
+       processing complies with this Section and the Excluded
+       Party does not independently use or exploit the Work.
 
    (d) AUTHOR-GRANTED AUTHORIZATION.
 
