@@ -98,6 +98,10 @@ The English license text controls. This README is an informational summary and d
 5. Ensure contributors and redistributors are aware of the applicable restrictions.
 6. Consider obtaining qualified legal advice before adopting the license for commercial or organizational use.
 
+## IMPORTANT
+
+`MITNAI` Is not Open-Source compliant. It is source-avaliable. People (humans) have full rights and control over the files in said work. Artificial Intelligence (AI) does not.
+
 ## License
 
 Copyright (c) 2026 AzimuthalLLC.
