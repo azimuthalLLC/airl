@@ -5,182 +5,88 @@ SPDX-License-Identifier: LicenseRef-MITNAI
 
 Copyright (c) 2026 AzimuthalLLC
 
-Permission is hereby granted, free of charge, to any person
-or entity, except as expressly excluded under Section (III),
-obtaining a copy of this software and associated files
-(the "Work"), to deal in the Work without restriction,
-including without limitation the rights to use, copy, modify,
-merge, publish, distribute, sublicense, and/or sell copies
-of the Work, subject to the following conditions:
+1. Grant of Permission
 
-(I) COPYRIGHT AND NOTICE.
+Permission is hereby granted, free of charge, to any person or entity, except for Excluded Parties defined under this License, obtaining a copy of this software and associated files (the "Work"), to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, subject to the conditions and restrictions of this License.
 
-The above copyright notice and this permission notice shall
-be included in all copies or substantial portions of the Work.
+This License permits personal, educational, research, and commercial use, including the development, modification, redistribution, and creation of derivative works.
 
-Redistributions and derivative works shall retain the
-applicable copyright notices and the terms of this License.
+All permissions granted under this License remain subject to the exclusions and restrictions established below.
 
-(II) ARTIFICIAL INTELLIGENCE RESTRICTIONS.
+2. Copyright and Attribution
 
-No permission is granted under this License to use,
-reproduce, process, or incorporate the Work into artificial
-intelligence systems or associated services for the purposes
-described below.
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Work.
 
-(II-A) DEFINITION OF ARTIFICIAL INTELLIGENCE.
+Redistributions and derivative works shall retain applicable copyright notices and the terms of this License.
 
-For purposes of this License, Artificial Intelligence ("AI")
-means computational systems designed to perform tasks
-associated with human intelligence, including learning,
-reasoning, decision-making, content generation, pattern
-recognition, and autonomous operation.
+3. Excluded Organizations
 
-This definition includes, but is not limited to, machine
-learning models, large language models, generative AI
-systems, automated coding systems, AI agents, and
-AI-powered development tools.
+Notwithstanding the permissions granted under this License, the following organizations and their applicable affiliated entities are expressly excluded from the permissions granted:
 
-(II-B) PROHIBITED ACTIVITIES.
+- OpenAI, Inc. and its applicable affiliated entities.
+- Anthropic PBC and its applicable affiliated entities.
+- Perplexity AI and its applicable affiliated entities.
+- DeepSeek and its applicable affiliated entities.
+- Successor organizations, subsidiaries, and entities under common control with the organizations identified above, to the extent legally applicable.
 
-No person or entity is granted permission under this License
-to use the Work as input, reference material, or source
-material for:
+An "Excluded Party" means an organization identified above, its applicable affiliated entities, and any employee, contractor, representative, or automated system acting on its behalf or at its direction for organizational purposes.
 
-(I) Generating, writing, completing, or modifying source
-code through AI systems.
+Excluded Parties are not granted permission to access, use, copy, modify, distribute, sublicense, or otherwise exercise rights in the Work unless expressly authorized in writing by the Copyright Holder.
 
-(II) Debugging, troubleshooting, reviewing, or analyzing
-the Work through AI systems.
+4. Artificial Intelligence Use
 
-(III) Identifying, investigating, or analyzing
-vulnerabilities through AI systems.
+For purposes of this License, Artificial Intelligence ("AI") means computational systems designed to perform tasks associated with human intelligence, including learning, reasoning, decision-making, content generation, pattern recognition, and autonomous operation. This includes machine learning models, large language models, generative AI systems, automated coding systems, AI agents, and AI-powered development tools.
 
-(IV) Training, fine-tuning, benchmarking, or evaluating
-AI or machine learning models using the Work.
+Individuals and entities permitted to use the Work may use AI-powered tools for their own independent development, debugging, troubleshooting, code review, and other ordinary activities, provided that such use does not grant an Excluded Party independent rights to retain, exploit, or use the Work for its own organizational purposes.
 
-(V) Generating derivative software, documentation, or
-other materials through AI systems using the Work.
+Excluded Parties are not permitted under this License to use the Work for AI training, pre-training, fine-tuning, model development, benchmarking, evaluation, distillation, reinforcement learning, or the generation of derivative software, documentation, or other materials for their own organizational purposes.
 
-(VI) Reproducing, summarizing, or processing substantial
-portions of the Work through automated AI systems.
+Excluded Parties may not independently collect, crawl, scrape, reproduce, process, or retain the Work for purposes prohibited by this License.
 
-(II-C) AUTOMATED ACCESS AND CRAWLING.
+An Excluded Party may process the Work solely as a service provider acting on the documented instructions of an authorized licensee, but only to the extent necessary to provide the requested service and subject to applicable contractual restrictions. This limited processing does not grant the service provider independent rights in the Work.
 
-No permission is granted under this License for AI-powered
-crawlers, scrapers, bots, or autonomous agents to access,
-collect, reproduce, or process the Work for the purposes
-prohibited under Section (II-B).
+These restrictions apply regardless of whether an AI system operates locally, remotely, privately, publicly, through an API, through cloud infrastructure, or through another computing environment.
 
-(II-D) LOCAL AND REMOTE SYSTEMS.
+5. Author-Granted Authorization
 
-The restrictions established in this Section apply
-regardless of whether an AI system operates locally,
-remotely, privately, publicly, through an API, through
-cloud infrastructure, or through any other computing
-environment.
+The Copyright Holder may grant written authorization to otherwise excluded individuals, organizations, or entities, including permission for specific AI-related activities.
 
-(II-E) RESERVATION OF RIGHTS.
+Such authorization may establish permitted activities, applicable conditions, limitations, participating organizations, and the duration of the permission.
 
-All rights not expressly granted under this License are
-reserved by the Copyright Holder. No rights or permissions
-are granted for AI-related activities prohibited under
-this Section.
+Authorization applies only to the activities and circumstances expressly identified in the written permission. No authorization shall be implied solely from the publication, distribution, or availability of the Work.
 
-(III) RESTRICTED ORGANIZATIONS.
+6. Modifications and Redistribution
 
-Notwithstanding the permissions granted under Section (I),
-the following organizations are expressly excluded from
-the permissions granted by this License:
+Authorized recipients may modify, distribute, sublicense, and create derivative works, provided that they retain the applicable copyright notices and include a copy of this License with redistributed versions.
 
-(I) OpenAI and its applicable affiliated entities.
+Modified versions must not falsely represent themselves as original or official releases of AzimuthalLLC.
 
-(II) Anthropic PBC and its applicable affiliated entities.
+Redistribution and derivative works remain subject to the applicable exclusions and restrictions established by this License. No redistribution or sublicense may grant an Excluded Party rights that were not originally granted or separately authorized in writing by the Copyright Holder.
 
-(III) Perplexity AI and its applicable affiliated entities.
+7. Patent Rights
 
-(IV) DeepSeek and its applicable affiliated entities.
+No express or implied patent license is granted under this License.
 
-(V) Any successor organizations, subsidiaries, or entities
-under common control with the organizations identified
-above, to the extent legally applicable.
+Nothing in this License shall be interpreted as granting permission to exercise patent rights owned or controlled by the Copyright Holder, except where expressly granted in a separate written agreement.
 
-The organizations identified in this Section are not
-granted permission under this License to use, copy, modify,
-distribute, sublicense, or otherwise exercise the rights
-granted under Section (I).
+8. Trademarks and Endorsement
 
-These restrictions also apply to employees, contractors,
-representatives, and automated systems acting on behalf
-of the identified organizations when exercising rights
-in the Work for organizational purposes.
+This License does not grant permission to use the trademarks, service marks, logos, trade names, or other branding associated with AzimuthalLLC.
 
-The restrictions in this Section are independent of the
-AI restrictions established under Section (II).
+The name AzimuthalLLC or the names of its contributors shall not be used to endorse or promote derivative products without prior written permission.
 
-(IV) PATENT RIGHTS.
+9. Termination
 
-No express or implied patent license is granted under
-this License.
+Permissions granted under this License automatically terminate upon a material violation of its terms, subject to applicable law.
 
-Nothing in this License shall be interpreted as granting
-permission to exercise patent rights owned or controlled
-by the Copyright Holder, except where such permission
-is expressly granted in a separate written agreement.
+Upon termination, the affected recipient must cease exercising the permissions granted under this License unless and until those permissions are validly reinstated.
 
-(V) MODIFICATIONS AND REDISTRIBUTION.
+Termination shall not affect rights or remedies that accrued before termination.
 
-Any person or entity authorized to redistribute or modify
-the Work shall preserve the applicable copyright notices
-and include a copy of this License with the redistributed
-Work.
+10. Disclaimer of Warranty
 
-Modified versions shall not falsely represent themselves
-as original or official releases of AzimuthalLLC.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
-The restrictions established under Sections (II) and
-(III) shall remain applicable to copies and derivative
-works distributed under this License.
+11. Limitation of Liability
 
-(VI) TRADEMARKS AND ENDORSEMENT.
-
-This License does not grant permission to use the
-trademarks, service marks, logos, trade names, or other
-branding associated with AzimuthalLLC.
-
-The name AzimuthalLLC or the names of its contributors
-shall not be used to endorse or promote derivative
-products without prior written permission.
-
-(VII) TERMINATION.
-
-Any permissions granted under this License shall
-automatically terminate upon a material violation of
-its terms, subject to applicable law.
-
-Upon termination, the affected recipient shall cease
-exercising the permissions granted under this License
-unless and until those permissions are validly reinstated.
-
-Termination shall not affect rights or remedies that
-accrued before termination.
-
-(VIII) DISCLAIMER.
-
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT.
-
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
-BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
-WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-OR THE USE OR OTHER DEALINGS IN THE WORK.
-
-MITNAI License — Version 1.0
-
-Copyright (c) 2026 AzimuthalLLC.
-
-All rights reserved, subject to the permissions
-expressly granted under this License.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
