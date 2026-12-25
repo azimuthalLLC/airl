@@ -2,9 +2,9 @@
 
 **`AiRL`** (Artificial Intelligence Restrictions License) is a license designed to restrict the use of works by artificial intelligence systems for crawling, using your content as training material, and do anything to your own work.
 
-It permits conventional human use, modification, and redistribution while prohibiting AI training, AI assisted development, inference, evaluation, and related activities unless the copyright holder grants prior express written permission.
+It permits humans to the same rights that they will have with any other OSI approved license (GPL 3.0 & MIT) but Artificial Intelligence will have all rights to it denied and this includes the rights to, help with working on the work, creating derivatives of said work, and more inside of `LICENSE`.
 
-`AiRL-1.0` is **not** an OSI approved open-source license.
+`AiRL-1.0` is **not** approved by OSI (Open-Source). It is **Source-available**
 
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
 
@@ -12,11 +12,11 @@ It permits conventional human use, modification, and redistribution while prohib
 
 ## Motivation
 
-Publicly available source code, documentation, and websites are routinely used in the development of large language models and other AI systems.
+Code around Github Repositories and many other stuff that is online has been said to be used for Artificial Intelligence training.
 
-Several AI companies have publicly acknowledged training on publicly available internet data, including source code from platforms such as GitHub.
+Several AI companies have publicly said that they've trained their AI on publicly available internet work including source code from platforms such as GitHub.
 
-`AiRL` exists to give copyright holders a clear, explicit way to communicate that their work is **not** licensed for AI training or AI assisted use. It preserves broad permissions for human developers while imposing strict restrictions on AI systems and AI related activities.
+`AiRL` exists to give the Github Repositories owners or Organization more control over their rights for what happens to their work. It is an explicit way to communicate that their work is **not** licensed for AI training or AI assisted use. It preserves normal permissions (MIT & GPL 3.0) for human developers while imposing strict restrictions on AI systems and AI related activities.
 
 ---
 
@@ -28,13 +28,12 @@ Several AI companies have publicly acknowledged training on publicly available i
 - Prevent indirect or delegated AI use through third-party services, APIs, contractors, or other means.
 - Require retention of copyright and license notices and full flow-down of the license terms.
 
-The complete legal terms are contained in the `LICENSE` file. This README is an informational summary only.
-
+The complete legal terms are contained in the `LICENSE` file.
 ---
 
 ## AI Industry Context
 
-Major AI developers have documented practices involving publicly available data:
+ Many major AI companies have publicly said that they use practices involving publicly available data to train their LLM's (AI):
 
 - **OpenAI**  Describes use of publicly available internet information and source code in model development.  
   [How ChatGPT and foundation models are developed](https://openai.com/policies/how-chatgpt-and-our-foundation-models-are-developed/) · [Codex announcement](https://openai.com/index/openai-codex/) · [Crawlers](https://developers.openai.com/api/docs/bots)
@@ -48,7 +47,7 @@ Major AI developers have documented practices involving publicly available data:
 - **Perplexity**  Documents its crawlers and distinguishes search crawling from other AI activities.  
   [Crawlers documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 
-These disclosures illustrate why some copyright holders choose to place explicit contractual restrictions on AI related uses rather than relying solely on public availability.
+These disclosures says why some copyright holders choose to place explicit contractual restrictions on AI related uses rather than relying solely on public availability.
 
 ---
 
