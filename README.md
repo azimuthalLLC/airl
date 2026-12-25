@@ -17,6 +17,12 @@ software-use rights for permitted human users.
 
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
 
+## Why Did We Make `AiRL`
+
+`AiRL` was made because of recent announcements from Sam Altman and other AI Companies. Sam Altman has said that AI is becoming smarter than regular people in important areas. This was also made because of AI crawlers, companies training LLM's, and because AI is used for malicious purposes and to do regular human stuff.
+
+We want to protect the work people do with their hard earned knowledge within technology and coding. I personally accept AI to be used for coding if it's checked by humans before going into production.
+
 
 ## Why Choose `AiRL`?
 
