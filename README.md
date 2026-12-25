@@ -141,9 +141,9 @@ law and the enforceability of the license terms.
 
 If you're using `AiRL-1.0` inside your repository or
 Markdown (.md) file, use this Shields.io badge:
-
+```
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
-
+```
 The badge displays the `AiRL-1.0` license and links
 directly to your repository's LICENSE file.
 
