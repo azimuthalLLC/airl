@@ -2,14 +2,14 @@
                  RESTRICTIONS LICENSE
                        AiRL-1.0
 
-             SPDX-License-Identifier:
+               SPDX-License-Identifier:
                   LicenseRef-AiRL-1.0
 
-            Source-Available License
-          (Not OSI-Approved Open Source)
+              Source-Available License
+            (Not OSI-Approved Open Source)
 
-               Copyright (c) 2026
-                  AzimuthalLLC
+                 Copyright (c) 2026
+                    AzimuthalLLC
 
 
     Permission is hereby granted to any person or entity,
@@ -54,51 +54,75 @@
     machine learning, neural network, generative model,
     foundation model, large language model, automated
     agent, coding assistant, embedding system, retrieval
-    system, or other computational system designed or
-    used to generate, predict, classify, analyze, learn
-    from, or produce outputs based on data.
+    system, local model, cloud model, or other
+    computational system designed or used to generate,
+    predict, classify, analyze, learn from, or produce
+    outputs based on data, whether running locally,
+    on-device, self-hosted, or in the cloud.
 
-    "Prohibited AI Actor" means any AI System, its
-    operator, developer, provider, owner, agent, or any
-    person or entity acting for, through, on behalf of,
-    or for the benefit of an AI System.
+    "Owner" means the copyright holder of the Work, or
+    if the Work is maintained in a repository or by an
+    organization, the owner of that repository or
+    organization.
 
-    "Prohibited AI Use" means any access to, acquisition,
-    reading, copying, storage, processing, analysis, or
-    other use of a Covered Artifact by or for an AI
-    System, whether directly or indirectly.
+    "Prohibited AI Actor" means any person or entity
+    that uses a Covered Artifact with any AI System
+    without prior express written permission from the
+    Owner.
 
 
-                (b) Prohibited Activities
+                (b) Strict Prohibition on AI Training
+
+    No person or entity is granted permission under this
+    License to use any Covered Artifact for training,
+    pretraining, fine-tuning, or improving any AI System,
+    whether local, cloud-based, commercial, or non-
+    commercial. This prohibition is absolute and cannot
+    be waived or permitted by the Owner under this
+    License.
+
+
+                (c) Prohibited AI Activities
 
     No Prohibited AI Actor is granted permission under
-    this License to access, read, inspect, view, retrieve,
-    copy, reproduce, download, store, cache, crawl,
-    scrape, index, ingest, extract, process, analyze,
-    classify, summarize, transform, modify, distribute,
-    or otherwise use any Covered Artifact.
+    this License to use any AI System with a Covered
+    Artifact for any purpose, including but not limited
+    to:
 
-    Prohibited AI Uses include, without limitation:
-
-        (i)    AI-assisted coding, debugging, or code review;
+        (i)    AI-assisted coding, writing, editing,
+               debugging, or code review;
 
         (ii)   Automated security audits or vulnerability
                analysis;
 
-        (iii)  Model training, pretraining, or fine-tuning;
+        (iii)  Inference, evaluation, testing, or
+               benchmarking;
 
-        (iv)   Inference, evaluation, testing, or benchmarking;
-
-        (v)    Retrieval-augmented generation and embedding
+        (iv)   Retrieval-augmented generation and embedding
                creation;
 
-        (vi)   Dataset creation or synthetic data generation;
+        (v)    Dataset creation or synthetic data generation;
 
-        (vii)  AI research, development, improvement, or
-               commercial exploitation.
+        (vi)   Any other use of an AI System involving the
+               Covered Artifact.
 
 
-             (c) No Pass-Through or Delegation
+                (d) Permission Required for AI Use
+
+    A person or entity may only use an AI System with a
+    Covered Artifact if the Owner has granted prior
+    express written permission.
+
+    Permission must be manually and explicitly given by
+    the Owner. No implied, automatic, oral, or general
+    permission exists under this License.
+
+    Contributors to the Work may only use AI Systems with
+    the Work if the Owner has specifically and manually
+    authorized them in writing.
+
+
+             (e) No Pass-Through or Delegation
 
     No licensee may authorize, facilitate, delegate, or
     arrange any Prohibited AI Use.
@@ -108,7 +132,7 @@
     contractors, agents, or other indirect means.
 
 
-                 (d) Universal Application
+                 (f) Universal Application
 
     These restrictions apply regardless of whether an
     AI System is public or private, commercial or
@@ -117,14 +141,11 @@
 
     No exception is granted for human-directed,
     educational, research, internal, personal, or
-    noncommercial AI use.
-
-    No person, including the copyright holder, may
-    grant, delegate, or approve an exception to these
-    restrictions under this License.
+    noncommercial AI use without the required written
+    permission from the Owner.
 
 
-       (e) Reservation of Rights and Termination
+       (g) Reservation of Rights and Termination
 
     All rights not expressly granted are reserved.
 
@@ -166,4 +187,4 @@
                     END OF LICENSE
 
              Copyright (c) 2026 AzimuthalLLC.
-                  All Rights Reserved.
+                All Rights Reserved.
