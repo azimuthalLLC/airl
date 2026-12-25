@@ -1,6 +1,6 @@
-# AiRL — Artificial Intelligence Restrictions License
+# `AiRL` — Artificial Intelligence Restrictions License
 
-**AiRL** (Artificial Intelligence Restrictions License) is a source-available license designed to restrict the use of licensed works by artificial intelligence systems.
+**`AiRL`** (Artificial Intelligence Restrictions License) is a source-available license designed to restrict the use of licensed works by artificial intelligence systems.
 
 It permits conventional human use, modification, and redistribution while prohibiting AI training, AI-assisted development, inference, evaluation, and related activities unless the copyright holder grants prior express written permission.
 
@@ -58,7 +58,7 @@ Add this badge to your README:
 ```
 ---
 
-## Applying AiRL to a Project
+## Applying `AiRL` to a Project
 
 1. Place the complete `LICENSE` file in the project root.
 2. Update the copyright notice with the correct holder and year.
@@ -71,7 +71,7 @@ Add this badge to your README:
 
 ## Important Notes
 
-- AiRL-1.0 is a **source-available** license, not an open-source license under the OSI definition.
+- `AiRL-1.0` is a **source-available** license, not an open-source license under the OSI definition.
 - Humans may exercise the permissions expressly granted, subject to the license conditions.
 - Artificial intelligence systems are **not** granted permission to use covered works for the prohibited activities listed in the license.
 - The English text of the `LICENSE` file is authoritative. This README does not grant additional rights or impose additional restrictions.
@@ -83,7 +83,7 @@ Add this badge to your README:
 
 Copyright (c) 2026 AzimuthalLLC.
 
-This project is distributed under **AiRL-1.0**.  
+This project is distributed under **`AiRL-1.0`**.  
 See the [`LICENSE`](./LICENSE) file for the complete terms and conditions.
 
 Repository: https://github.com/azimuthalLLC/airl
