@@ -1,10 +1,10 @@
-# `AiRL` — Artificial Intelligence Restrictions License
+# `AiRL`  Artificial Intelligence Restrictions License
 
-**`AiRL`** (Artificial Intelligence Restrictions License) is a source-available license designed to restrict the use of licensed works by artificial intelligence systems.
+**`AiRL`** (Artificial Intelligence Restrictions License) is a license designed to restrict the use of works by artificial intelligence systems for crawling, using your content as training material, and do anything to your own work.
 
-It permits conventional human use, modification, and redistribution while prohibiting AI training, AI-assisted development, inference, evaluation, and related activities unless the copyright holder grants prior express written permission.
+It permits conventional human use, modification, and redistribution while prohibiting AI training, AI assisted development, inference, evaluation, and related activities unless the copyright holder grants prior express written permission.
 
-`AiRL-1.0` is **not** an OSI-approved open-source license.
+`AiRL-1.0` is **not** an OSI approved open-source license.
 
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
 
@@ -12,9 +12,11 @@ It permits conventional human use, modification, and redistribution while prohib
 
 ## Motivation
 
-Publicly available source code, documentation, and websites are routinely used in the development of large language models and other AI systems. Several AI companies have publicly acknowledged training on publicly available internet data, including source code from platforms such as GitHub.
+Publicly available source code, documentation, and websites are routinely used in the development of large language models and other AI systems.
 
-AiRL exists to give copyright holders a clear, explicit way to communicate that their work is **not** licensed for AI training or AI-assisted use. It preserves broad permissions for human developers while imposing strict restrictions on AI systems and AI-related activities.
+Several AI companies have publicly acknowledged training on publicly available internet data, including source code from platforms such as GitHub.
+
+`AiRL` exists to give copyright holders a clear, explicit way to communicate that their work is **not** licensed for AI training or AI assisted use. It preserves broad permissions for human developers while imposing strict restrictions on AI systems and AI related activities.
 
 ---
 
@@ -34,19 +36,19 @@ The complete legal terms are contained in the `LICENSE` file. This README is an 
 
 Major AI developers have documented practices involving publicly available data:
 
-- **OpenAI** — Describes use of publicly available internet information and source code in model development.  
+- **OpenAI**  Describes use of publicly available internet information and source code in model development.  
   [How ChatGPT and foundation models are developed](https://openai.com/policies/how-chatgpt-and-our-foundation-models-are-developed/) · [Codex announcement](https://openai.com/index/openai-codex/) · [Crawlers](https://developers.openai.com/api/docs/bots)
 
-- **Anthropic** — Provides transparency materials and crawler documentation.  
+- **Anthropic**  Provides transparency materials and crawler documentation.  
   [Transparency Hub](https://www.anthropic.com/transparency) · [Web crawling information](https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
 
-- **Google** — Offers controls such as Google-Extended for managing generative AI use of web content.  
+- **Google**  Offers controls such as Google-Extended for managing generative AI use of web content.  
   [Google-Extended](https://developers.google.com/crawling/docs/google-extended) · [Generative AI content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)
 
-- **Perplexity** — Documents its crawlers and distinguishes search crawling from other AI activities.  
+- **Perplexity**  Documents its crawlers and distinguishes search crawling from other AI activities.  
   [Crawlers documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 
-These disclosures illustrate why some copyright holders choose to place explicit contractual restrictions on AI-related uses rather than relying solely on public availability.
+These disclosures illustrate why some copyright holders choose to place explicit contractual restrictions on AI related uses rather than relying solely on public availability.
 
 ---
 
