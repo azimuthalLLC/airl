@@ -3,18 +3,17 @@
                        AiRL-1.0
 
                SPDX-License-Identifier:
-                  LicenseRef-AiRL-1.0
+                 LicenseRef-AiRL-1.0
 
-              Source-Available License
+               Source-Available License
             (Not OSI-Approved Open Source)
 
                  Copyright (c) 2026
                     AzimuthalLLC
 
 
-    Permission is hereby granted to any person or entity,
-    other than a Prohibited AI Actor (defined below), to
-    use, copy, modify, merge, publish, distribute,
+    Permission is hereby granted to any person or entity
+    to use, copy, modify, merge, publish, distribute,
     sublicense, and/or sell copies of the Work, subject
     to the conditions of this License.
 
@@ -25,6 +24,9 @@
     identifier, and all other applicable rights notices
     must be retained in all copies or substantial
     portions of the Work.
+
+    "Work" means the material that the Owner has made
+    available under this License.
 
     "Covered Artifact" means the Work and any copy,
     modification, derivative work, or substantial
@@ -50,44 +52,52 @@
 
                     (a) Definitions
 
-    "AI System" means any artificial intelligence,
-    machine learning, neural network, generative model,
-    foundation model, large language model, automated
-    agent, coding assistant, embedding system, retrieval
-    system, local model, cloud model, or other
-    computational system designed or used to generate,
-    predict, classify, analyze, learn from, or produce
-    outputs based on data, whether running locally,
-    on-device, self-hosted, or in the cloud.
+    "AI System" means any machine learning model,
+    including any neural network, generative model,
+    foundation model, large language model, or
+    embedding model, and any agent, coding assistant,
+    retrieval system, or other tool to the extent it
+    relies on such a model. This includes models that
+    run locally, on-device, self-hosted, or in the
+    cloud.
 
-    "Owner" means the copyright holder of the Work, or
-    if the Work is maintained in a repository or by an
-    organization, the owner of that repository or
-    organization.
+    The following are not Prohibited AI Use, provided
+    that no Covered Artifact is used to train or
+    improve an AI System and no content is generated
+    from it: automated malware or spam filtering, and
+    accessibility tools used by a person to read or
+    operate the Work.
 
-    "Prohibited AI Actor" means any person or entity
-    that uses a Covered Artifact with any AI System
-    without prior express written permission from the
-    Owner.
+    "Owner" means the copyright holder or holders of
+    the Work named in its original copyright notice,
+    and their legal successors. Hosting, copying,
+    forking, or modifying the Work, or owning a
+    repository or organization that contains it, does
+    not make any person an Owner.
+
+    "Prohibited AI Use" means any use described in
+    Section 2(b), and any use described in Section 2(c)
+    made without the permission required by
+    Section 2(d).
 
 
                 (b) Strict Prohibition on AI Training
 
-    No person or entity is granted permission under this
-    License to use any Covered Artifact for training,
-    pretraining, fine-tuning, or improving any AI System,
+    No permission is granted under this License to use
+    any Covered Artifact for training, pretraining,
+    fine-tuning, distilling, or improving any AI System,
     whether local, cloud-based, commercial, or non-
-    commercial. This prohibition is absolute and cannot
-    be waived or permitted by the Owner under this
-    License.
+    commercial. Permission under Section 2(d) does not
+    extend to any such use. The Owner may permit it
+    only through a separate written license.
 
 
-                (c) Prohibited AI Activities
+                (c) Restricted AI Activities
 
-    No Prohibited AI Actor is granted permission under
-    this License to use any AI System with a Covered
-    Artifact for any purpose, including but not limited
-    to:
+    Except with permission under Section 2(d), no
+    permission is granted to use any AI System with a
+    Covered Artifact for any purpose, including but not
+    limited to:
 
         (i)    AI-assisted coding, writing, editing,
                debugging, or code review;
@@ -103,15 +113,18 @@
 
         (v)    Dataset creation or synthetic data generation;
 
-        (vi)   Any other use of an AI System involving the
+        (vi)   Crawling, scraping, or collecting data for
+               use by or with an AI System;
+
+        (vii)  Any other use of an AI System involving the
                Covered Artifact.
 
 
                 (d) Permission Required for AI Use
 
-    A person or entity may only use an AI System with a
-    Covered Artifact if the Owner has granted prior
-    express written permission.
+    A person or entity may only perform an activity in
+    Section 2(c) if the Owner has granted prior express
+    written permission.
 
     Permission must be manually and explicitly given by
     the Owner. No implied, automatic, oral, or general
@@ -159,10 +172,12 @@
     terminates the permissions granted to the
     violating party.
 
-    For an unintentional violation by a non-AI licensee,
-    permissions may be reinstated if the violation is
-    fully cured within thirty (30) days after written
-    notice.
+    For an unintentional violation that did not involve
+    a use described in Section 2(b), permissions are
+    reinstated if, within thirty (30) days after written
+    notice, the violating party stops the violation and,
+    where possible, deletes any outputs, datasets, and
+    embeddings produced by it.
 
     No cure or reinstatement retroactively authorizes
     a prohibited use.
@@ -187,4 +202,4 @@
                     END OF LICENSE
 
              Copyright (c) 2026 AzimuthalLLC.
-                All Rights Reserved.
+              All Rights Reserved.
