@@ -1,214 +1,89 @@
-# `AiRL` — Artificial Intelligence Restrictions License
+# AiRL — Artificial Intelligence Restrictions License
 
-`AiRL` (Artificial Intelligence Restrictions License) is a
-custom source-available license inspired by `MIT-NC
-(MIT — No Claude)`.
+**AiRL** (Artificial Intelligence Restrictions License) is a source-available license designed to restrict the use of licensed works by artificial intelligence systems.
 
-It is designed to restrict the use of licensed work by
-artificial intelligence systems, including reading,
-copying, analyzing, summarizing, processing, and creating
-derivatives or datasets for AI training and other
-AI-related purposes.
+It permits conventional human use, modification, and redistribution while prohibiting AI training, AI-assisted development, inference, evaluation, and related activities unless the copyright holder grants prior express written permission.
 
-`AiRL-1.0` establishes licensing conditions intended to
-protect developers' control over how their work may be
-used by AI systems while preserving conventional
-software-use rights for permitted human users.
+`AiRL-1.0` is **not** an OSI-approved open-source license.
 
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
 
-## Why Did We Make `AiRL`
+---
 
-`AiRL` was made because of recent announcements from Sam Altman and other AI Companies. Sam Altman has said that AI is becoming smarter than regular people in important areas. This was also made because of AI crawlers, companies training LLM's, and because AI is used for malicious purposes and to do regular human stuff.
+## Motivation
 
-We want to protect the work people do with their hard earned knowledge within technology and coding. I personally accept AI to be used for coding if it's checked by humans before going into production.
+Publicly available source code, documentation, and websites are routinely used in the development of large language models and other AI systems. Several AI companies have publicly acknowledged training on publicly available internet data, including source code from platforms such as GitHub.
 
+AiRL exists to give copyright holders a clear, explicit way to communicate that their work is **not** licensed for AI training or AI-assisted use. It preserves broad permissions for human developers while imposing strict restrictions on AI systems and AI-related activities.
 
-## Why Choose `AiRL`?
+---
 
-Publicly available material, including GitHub repositories,
-documentation, websites, and other online resources, may
-be used in the development of artificial intelligence
-systems.
+## Key Goals
 
-AI developers have publicly described using publicly
-available internet information, datasets, and source code
-in model development. These practices raise questions
-about how developers can communicate restrictions on the
-use of their work.
+- Allow normal human use, copying, modification, distribution, and commercial sale of the work (subject to the license terms).
+- Prohibit the use of the work for training, fine-tuning, or improving any AI system.
+- Prohibit AI-assisted coding, debugging, code review, analysis, retrieval-augmented generation, embedding creation, evaluation, and benchmarking without prior written permission.
+- Prevent indirect or delegated AI use through third-party services, APIs, contractors, or other means.
+- Require retention of copyright and license notices and full flow-down of the license terms.
 
-`AiRL` provides a licensing framework intended to address
-these concerns while preserving conventional software-use
-rights.
+The complete legal terms are contained in the `LICENSE` file. This README is an informational summary only.
 
-`AiRL` is intended to:
+---
 
-- Permit conventional human use, modification, and
-  redistribution, subject to the license terms.
-- Restrict specified AI-related uses, including model
-  training, development, evaluation, and benchmarking.
-- Prohibit AI-assisted coding, debugging, and code review
-  under the strict AiRL-1.0 terms.
-- Prevent indirect AI use through intermediaries,
-  third-party services, APIs, or other means.
-- Establish conditions for redistribution, derivative
-  works, and the reservation of rights.
+## AI Industry Context
 
+Major AI developers have documented practices involving publicly available data:
 
-## AI Industry Disclosures
+- **OpenAI** — Describes use of publicly available internet information and source code in model development.  
+  [How ChatGPT and foundation models are developed](https://openai.com/policies/how-chatgpt-and-our-foundation-models-are-developed/) · [Codex announcement](https://openai.com/index/openai-codex/) · [Crawlers](https://developers.openai.com/api/docs/bots)
 
-Several AI developers have publicly disclosed information
-about the data and sources used in developing their models.
+- **Anthropic** — Provides transparency materials and crawler documentation.  
+  [Transparency Hub](https://www.anthropic.com/transparency) · [Web crawling information](https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
 
-The following resources provide examples of those
-disclosures.
+- **Google** — Offers controls such as Google-Extended for managing generative AI use of web content.  
+  [Google-Extended](https://developers.google.com/crawling/docs/google-extended) · [Generative AI content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)
 
-### OpenAI
+- **Perplexity** — Documents its crawlers and distinguishes search crawling from other AI activities.  
+  [Crawlers documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 
-- How ChatGPT and Our Foundation Models Are Developed:
-  https://openai.com/policies/how-chatgpt-and-our-foundation-models-are-developed/
+These disclosures illustrate why some copyright holders choose to place explicit contractual restrictions on AI-related uses rather than relying solely on public availability.
 
-- OpenAI Crawlers Documentation:
-  https://developers.openai.com/api/docs/bots
+---
 
-- OpenAI Codex Announcement:
-  https://openai.com/index/openai-codex/
+## Badge
 
-OpenAI describes using publicly available internet
-information and source code in model development. Its
-Codex announcement also discusses training on publicly
-available source code, including public GitHub repositories.
-
-
-### Anthropic (Claude)
-
-- Anthropic Transparency Hub:
-  https://www.anthropic.com/transparency
-
-- How Anthropic Crawls the Web:
-  https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
-
-- Anthropic Privacy Center:
-  https://privacy.claude.com/
-
-Anthropic provides information about its training data
-sources and documents crawlers used to collect web content.
-
-
-### Google (Gemini)
-
-- Google-Extended Documentation:
-  https://developers.google.com/crawling/docs/google-extended
-
-- Generative AI Content Controls:
-  https://developers.google.com/search/docs/fundamentals/gen-ai-controls
-
-Google documents controls that allow website owners to
-manage certain uses of their content in generative AI
-products.
-
-
-### Perplexity
-
-- Perplexity Crawlers Documentation:
-  https://docs.perplexity.ai/docs/resources/perplexity-crawlers
-
-Perplexity documents its web crawlers and explains the
-distinction between search crawling and other AI-related
-activities.
-
-
-### DeepSeek
-
-- DeepSeek Official Website:
-  https://www.deepseek.com/
-
-`AiRL` is intended to apply its AI-related restrictions
-without granting AI systems permission to use covered
-works. Refer to the LICENSE file for the complete terms.
-
-
-### Important Distinction
-
-These disclosures demonstrate that publicly available
-internet content, datasets, and source code can be used
-in AI development.
-
-`AiRL` is intended to make the Copyright Holder's
-licensing conditions explicit rather than assume that
-public availability automatically grants unrestricted
-permission for every use.
-
-The restrictions in `AiRL-1.0` are subject to applicable
-law and the enforceability of the license terms.
-
-
-## `AiRL` Badge
-
-If you're using `AiRL-1.0` inside your repository or
-Markdown (.md) file, use this Shields.io badge:
+Add this badge to your README:
 ```
 [![License: AiRL-1.0](https://img.shields.io/badge/License-AiRL--1.0-red.svg)](./LICENSE)
 ```
-The badge displays the `AiRL-1.0` license and links
-directly to your repository's LICENSE file.
+---
 
+## Applying AiRL to a Project
 
-## Project Status
+1. Place the complete `LICENSE` file in the project root.
+2. Update the copyright notice with the correct holder and year.
+3. Retain all required copyright, license, and SPDX notices in copies and substantial portions of the work.
+4. Add the AiRL badge to the project README.
+5. Ensure contributors understand the AI restrictions.
+6. Consider obtaining legal advice before adopting the license for commercial or organizational projects.
 
-`AiRL-1.0` is a custom, source-available license.
+---
 
-It is not the standard MIT License and is not an
-OSI-approved open-source license. Its additional
-restrictions distinguish it from conventional
-permissive open-source licenses.
+## Important Notes
 
-The complete LICENSE file contains the authoritative
-terms and conditions.
+- AiRL-1.0 is a **source-available** license, not an open-source license under the OSI definition.
+- Humans may exercise the permissions expressly granted, subject to the license conditions.
+- Artificial intelligence systems are **not** granted permission to use covered works for the prohibited activities listed in the license.
+- The English text of the `LICENSE` file is authoritative. This README does not grant additional rights or impose additional restrictions.
+- Enforceability is subject to applicable law, including any statutory exceptions (such as text-and-data mining provisions in certain jurisdictions).
 
-The English license text controls. This README is an
-informational summary and does not independently grant
-permissions or impose additional restrictions.
-
-
-## Applying `AiRL` to a Project
-
-1. Place the complete LICENSE file in the project's
-   root directory.
-2. Update the copyright notice to identify the applicable
-   copyright holder and year.
-3. Preserve the required copyright and license notices
-   in copies and substantial portions of the Work.
-4. Add the AiRL badge to the project's README.
-5. Ensure contributors and redistributors are aware of
-   the applicable restrictions.
-6. Consider obtaining qualified legal advice before
-   adopting the license for commercial or organizational
-   use.
-
-
-## IMPORTANT
-
-`AiRL-1.0` is not an OSI-approved open-source license.
-It is a source-available license.
-
-Humans may exercise the permissions expressly granted
-under the license, subject to its conditions.
-
-Artificial intelligence systems are not granted
-permission to access or use covered works under the
-prohibited activities described in `AiRL-1.0.`
-
+---
 
 ## License
 
 Copyright (c) 2026 AzimuthalLLC.
 
-This project is distributed under AiRL-1.0.
+This project is distributed under **AiRL-1.0**.  
+See the [`LICENSE`](./LICENSE) file for the complete terms and conditions.
 
-See LICENSE for the complete terms and conditions.
-
-For license information and project updates, visit the
-AiRL repository:
-
-https://github.com/azimuthalLLC/airl
+Repository: https://github.com/azimuthalLLC/airl
